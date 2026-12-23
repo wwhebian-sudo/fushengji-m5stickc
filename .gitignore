@@ -1,0 +1,16 @@
+# 构建产物
+build/
+.pio/
+.pioenvs/
+.build_*/
+.build_*
+*.elf
+*.map
+# 日志与临时文件
+*.log
+*.tmp
+serial*.txt
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
