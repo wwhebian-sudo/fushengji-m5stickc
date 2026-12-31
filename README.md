@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# fushengji-m5stickc
+
+Life in the Capital (*Fushengji*) text survival game for **M5StickC Plus**, featuring 99 events and 16 line-art illustrations.
+
+- **Hardware / Platform**: M5StickC Plus (ESP32)
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # 浮生记 · 去古代，过一生（M5StickC Plus 版）
 
 一个离线可玩的古代人生模拟器。随机降生到东汉 / 唐 / 北宋 / 明，从幼年到晚年一段段做选择，
